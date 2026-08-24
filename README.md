@@ -1,6 +1,7 @@
 📘 Excel Retail & Sales Analysis — Data Technician Bootcamp
 A summary of the Excel project completed during the Data Technician Bootcamp (13–16 July 2026). This project demonstrates practical Excel skills using multiple datasets, including retail sales, student grades, bike sales, and county‑product performance.
 
+----
 
 🚀 Skills Demonstrated
 SUM, SUMIF
@@ -20,6 +21,7 @@ Filtering and Sorting
 PivotTables & PivotCharts
 
 
+----
 
 📊 Project Tasks Completed
 Retail Sales Dataset
