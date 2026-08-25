@@ -37,7 +37,7 @@ Key findings:
 
 🇬🇧 UK & 🇦🇺 Australia have sales in all markets
 
-Female customers purchased fewer bikes than 👨 male customers
+Female customers purchased fewer bikes than male customers
 
 ### 🏙️ County–Product Sales Analysis
 Created PivotTable summarising sales by county and product
@@ -48,6 +48,9 @@ Categorised sales volume using SWITCH → High / Medium / Low
 Created charts from bike sales dataset
 
 Visualised trends across markets, age groups, and countries
+
+<img width="540" height="452" alt="image" src="https://github.com/user-attachments/assets/a0c5e728-3979-459c-80d0-9980e3c964e8" />
+
 
 ## 🔍 📈 Key Insights
 Clear sales patterns across counties and product types
